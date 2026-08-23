@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Hidden India | Discover Beyond the Hotspots</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <span>✦</span>
+
+        HIDDEN INDIA
+
+    </div>
+
+
+    <nav>
+
+        <a href="#problem">Problem</a>
+
+        <a href="#explore">Explore</a>
+
+        <a href="#ai">AI Guide</a>
+
+        <a href="#impact">Impact</a>
+
+    </nav>
+
+
+    <button
+        class="nav-button"
+        onclick="openGemFinder()">
+
+        Discover Places →
+
+    </button>
+
+</header>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+
+    <div class="hero-text">
+
+
+        <div class="eyebrow">
+
+            ✦ BEYOND THE TOURIST TRAIL
+
+        </div>
+
+
+        <h1>
+
+            Everyone knows
+            <span>the famous India.</span>
+
+        </h1>
+
+
+        <p>
+
+            But thousands of villages, heritage sites,
+            craft communities and natural wonders remain
+            outside the usual tourist map.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <button
+                class="primary-button"
+                onclick="goToExplore()">
+
+                Discover Hidden India →
+
+            </button>
+
+
+            <button
+                class="secondary-button"
+                onclick="goToProblem()">
+
+                Understand the Problem
+
+            </button>
+
+        </div>
+
+
+        <div class="hero-note">
+
+            ✦ AI-powered responsible tourism discovery
+
+        </div>
+
+    </div>
+
+
+
+    <div class="hero-visual">
+
+
+        <img
+            class="hero-slide active"
+            src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=85"
+            alt="Taj Mahal at sunrise">
+
+        <img
+            class="hero-slide"
+            src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=85"
+            alt="Snow-capped Himalayan valley">
+
+        <img
+            class="hero-slide"
+            src="https://images.unsplash.com/photo-1609947017136-9daf32a5eb16?auto=format&fit=crop&w=1200&q=85"
+            alt="Rural Indian valley road">
+
+        <img
+            class="hero-slide"
+            src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85"
+            alt="Indian mountain landscape">
+
+
+        <div class="floating-card">
+
+            <span>✦</span>
+
+            <div>
+
+                <strong>
+                    Hidden Gem
+                </strong>
+
+                <small>
+                    Waiting to be discovered
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= AI HIDDEN GEM FINDER MODAL ================= -->
+
+<div class="gem-finder-overlay" id="gemFinderOverlay">
+
+    <div class="gem-finder-modal">
+
+        <div class="gem-finder-header">
+
+            <h3>✦ AI Hidden Gem Finder</h3>
+
+            <button class="gem-finder-close" onclick="closeGemFinder()">×</button>
+
+        </div>
+
+        <p class="gem-finder-sub">
+            Select your destination state and budget to uncover unexplored spots.
+        </p>
+
+        <div class="gem-finder-controls">
+
+            <input
+                type="text"
+                id="gemStateInput"
+                placeholder="Enter State (e.g. Himachal, Kerala, Meghalaya, Goa...)">
+
+            <select id="gemBudgetSelect">
+                <option value="low">Budget: Low / Backpacker (Under ₹1,500/day)</option>
+                <option value="mid">Budget: Mid-range (₹1,500–4,000/day)</option>
+                <option value="high">Budget: Comfort / Premium (₹4,000+/day)</option>
+            </select>
+
+            <button class="ai-button" onclick="discoverGems()">
+                Discover Gems
+            </button>
+
+        </div>
+
+        <div class="gem-finder-results" id="gemFinderResults">
+
+            <div class="gem-finder-placeholder">
+                Type a state above and click "Discover Gems" to see AI-suggested offbeat spots.
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= PROBLEM ================= -->
+
+<section
+    class="problem"
+    id="problem">
+
+
+    <div class="section-title">
+
+        <div>
+
+            <div class="eyebrow">
+                THE PROBLEM
+            </div>
+
+            <h2>
+
+                India has thousands
+                of stories.
+
+                <span>
+                    Tourism hears only a few.
+                </span>
+
+            </h2>
+
+        </div>
+
+
+        <p>
+
+            Tourism is concentrated around a small
+            number of famous destinations while
+            many culturally significant and naturally
+            beautiful locations remain overlooked.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="comparison">
+
+
+        <!-- POPULAR -->
+
+        <div class="comparison-card">
+
+
+            <div class="tag red">
+
+                🔴 POPULAR HOTSPOT
+
+            </div>
+
+
+            <img
+                src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1000&q=85"
+                alt="Taj Mahal">
+
+
+            <div class="comparison-content">
+
+                <h3>
+                    Taj Mahal
+                </h3>
+
+                <p>
+                    Agra, Uttar Pradesh
+                </p>
+
+
+                <div class="pressure">
+
+                    <span>
+                        Tourist pressure
+                    </span>
+
+                    <strong>
+                        VERY HIGH
+                    </strong>
+
+                </div>
+
+
+                <div class="pressure-bar">
+
+                    <div class="very-high"></div>
+
+                </div>
+
+
+                <small>
+
+                    Globally famous destinations
+                    attract a large concentration
+                    of visitors.
+
+                </small>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="versus">
+
+            VS
+
+        </div>
+
+
+
+        <!-- HIDDEN -->
+
+        <div class="comparison-card">
+
+
+            <div class="tag green">
+
+                🟢 HIDDEN POTENTIAL
+
+            </div>
+
+
+            <img
+                src="https://images.unsplash.com/photo-1532664189809-02133fee698d?auto=format&fit=crop&w=1000&q=85"
+                alt="Indian hidden destination">
+
+
+            <div class="comparison-content">
+
+                <h3>
+                    Lesser-known India
+                </h3>
+
+                <p>
+                    Villages • Heritage • Nature
+                </p>
+
+
+                <div class="pressure">
+
+                    <span>
+                        Tourist pressure
+                    </span>
+
+                    <strong>
+                        LOWER
+                    </strong>
+
+                </div>
+
+
+                <div class="pressure-bar">
+
+                    <div class="low"></div>
+
+                </div>
+
+
+                <small>
+
+                    Places with cultural, natural and
+                    community value can receive
+                    responsible tourism.
+
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="opportunity">
+
+        <span>✦</span>
+
+        <strong>
+            Our opportunity:
+        </strong>
+
+        Spread tourism beyond the usual hotspots
+        and help local communities benefit.
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= HOTSPOT SWAP TOOL ================= -->
+
+<section
+    class="swap-section"
+    id="swap">
+
+
+    <div class="section-title">
+
+        <div>
+
+            <div class="eyebrow">
+                THE FIX • ONE CLICK AT A TIME
+            </div>
+
+            <h2>
+
+                Planning to visit a hotspot?
+
+                <span>
+                    See where else that trip could take you.
+                </span>
+
+            </h2>
+
+        </div>
+
+
+        <p>
+
+            Pick a destination that's already under
+            pressure. We'll match it to a lesser-known
+            place nearby with similar appeal.
+
+        </p>
+
+    </div>
+
+
+    <div class="swap-box">
+
+        <div class="swap-controls">
+
+            <label for="hotspotSelect">I was planning to visit...</label>
+
+            <select id="hotspotSelect" onchange="findAlternative()">
+                <option value="">Choose a popular destination</option>
+            </select>
+
+        </div>
+
+        <div class="swap-result" id="hotspotResult">
+
+            <strong>Pick a popular destination above 👆</strong>
+            <br><br>
+            I'll show you a lower-pressure alternative nearby with similar appeal.
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+
+    <div>
+
+        <strong>28+</strong>
+
+        <span>
+            States & UTs
+        </span>
+
+    </div>
+
+
+    <div>
+
+        <strong>1000+</strong>
+
+        <span>
+            Potential destinations
+        </span>
+
+    </div>
+
+
+    <div>
+
+        <strong>AI</strong>
+
+        <span>
+            Personalized discovery
+        </span>
+
+    </div>
+
+
+    <div>
+
+        <strong>♻</strong>
+
+        <span>
+            Responsible tourism
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= EXPLORE STATES ================= -->
+
+<section
+    class="explore"
+    id="explore">
+
+
+    <div class="section-title">
+
+
+        <div>
+
+            <div class="eyebrow">
+                STEP 01 • CHOOSE A STATE
+            </div>
+
+            <h2>
+
+                Choose a state.
+
+                <span>
+                    Find what tourists miss.
+                </span>
+
+            </h2>
+
+        </div>
+
+
+        <p>
+
+            Explore destinations beyond the most
+            famous attractions.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="state-grid">
+
+
+        <!-- RAJASTHAN -->
+
+        <div
+            class="state-card"
+            onclick="openState('Rajasthan')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=85"
+                alt="Rajasthan">
+
+
+            <div class="state-info">
+
+                <span>
+                    WEST • 01
+                </span>
+
+                <h3>
+                    Rajasthan
+                </h3>
+
+                <p>
+                    Beyond the famous forts
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- UTTAR PRADESH -->
+
+        <div
+            class="state-card"
+            onclick="openState('Uttar Pradesh')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=85"
+                alt="Uttar Pradesh">
+
+
+            <div class="state-info">
+
+                <span>
+                    NORTH • 02
+                </span>
+
+                <h3>
+                    Uttar Pradesh
+                </h3>
+
+                <p>
+                    Beyond the Taj Mahal
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- MEGHALAYA -->
+
+        <div
+            class="state-card"
+            onclick="openState('Meghalaya')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85"
+                alt="Meghalaya">
+
+
+            <div class="state-info">
+
+                <span>
+                    NORTH EAST • 03
+                </span>
+
+                <h3>
+                    Meghalaya
+                </h3>
+
+                <p>
+                    Villages, waterfalls & culture
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- KERALA -->
+
+        <div
+            class="state-card"
+            onclick="openState('Kerala')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85"
+                alt="Kerala">
+
+
+            <div class="state-info">
+
+                <span>
+                    SOUTH • 04
+                </span>
+
+                <h3>
+                    Kerala
+                </h3>
+
+                <p>
+                    Beyond the backwaters
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SIKKIM -->
+
+        <div
+            class="state-card"
+            onclick="openState('Sikkim')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=85"
+                alt="Sikkim">
+
+
+            <div class="state-info">
+
+                <span>
+                    NORTH EAST • 05
+                </span>
+
+                <h3>
+                    Sikkim
+                </h3>
+
+                <p>
+                    Quiet Himalayan escapes
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- GUJARAT -->
+
+        <div
+            class="state-card"
+            onclick="openState('Gujarat')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1609947017136-9daf32a5eb16?auto=format&fit=crop&w=900&q=85"
+                alt="Gujarat">
+
+
+            <div class="state-info">
+
+                <span>
+                    WEST • 06
+                </span>
+
+                <h3>
+                    Gujarat
+                </h3>
+
+                <p>
+                    Crafts & local communities
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- HIMACHAL PRADESH -->
+
+        <div
+            class="state-card"
+            onclick="openState('Himachal Pradesh')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85"
+                alt="Himachal Pradesh">
+
+
+            <div class="state-info">
+
+                <span>
+                    NORTH • 07
+                </span>
+
+                <h3>
+                    Himachal Pradesh
+                </h3>
+
+                <p>
+                    Beyond Shimla & Manali
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ODISHA -->
+
+        <div
+            class="state-card"
+            onclick="openState('Odisha')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85"
+                alt="Odisha">
+
+
+            <div class="state-info">
+
+                <span>
+                    EAST • 08
+                </span>
+
+                <h3>
+                    Odisha
+                </h3>
+
+                <p>
+                    Craft villages & quiet coastlines
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- TAMIL NADU -->
+
+        <div
+            class="state-card"
+            onclick="openState('Tamil Nadu')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=85"
+                alt="Tamil Nadu">
+
+
+            <div class="state-info">
+
+                <span>
+                    SOUTH • 09
+                </span>
+
+                <h3>
+                    Tamil Nadu
+                </h3>
+
+                <p>
+                    Heritage beyond the temple trail
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- MAHARASHTRA -->
+
+        <div
+            class="state-card"
+            onclick="openState('Maharashtra')">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85"
+                alt="Maharashtra">
+
+
+            <div class="state-info">
+
+                <span>
+                    WEST • 10
+                </span>
+
+                <h3>
+                    Maharashtra
+                </h3>
+
+                <p>
+                    Community-run conservation villages
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= AI CONCIERGE CHAT ================= -->
+
+<section
+    class="ai-section"
+    id="ai">
+
+
+    <div class="ai-section-intro">
+
+        <div class="eyebrow">
+            STEP 02 • MEET YOUR AI CONCIERGE
+        </div>
+
+        <h2>
+            Tell it anything.
+            <span>It finds the place.</span>
+        </h2>
+
+        <p>
+            No dropdowns, no fixed categories — describe a mood, a craft,
+            a landscape, in your own words. Claude matches it to a real,
+            low-pressure destination with room to host you.
+        </p>
+
+    </div>
+
+
+    <div class="chat-shell">
+
+
+        <div class="chat-header">
+
+            <div class="chat-header-left">
+
+                <div class="chat-icon">🏛</div>
+
+                <div>
+                    <strong>
+                        Hidden India Concierge AI
+                        <span class="verified-tick">✓</span>
+                    </strong>
+                    <small>
+                        <span class="live-dot"></span>
+                        Online & Analyzing Footfalls
+                    </small>
+                </div>
+
+            </div>
+
+            <div class="model-badge">
+                Gemini-Powered • Live
+            </div>
+
+        </div>
+
+
+        <div class="chat-log" id="chatLog"></div>
+
+
+        <div class="chat-input-row">
+
+            <input
+                id="chatInput"
+                type="text"
+                placeholder="Type your preferences (e.g. silent mountain monastery)..."
+                autocomplete="off">
+
+            <button
+                class="send-btn"
+                id="sendBtn"
+                aria-label="Send">
+                ➤
+            </button>
+
+        </div>
+
+
+        <p class="chat-footnote">
+            Powered by the Gemini API via a serverless function — your key never touches the browser.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= AI SCORE ================= -->
+
+<section class="score-section">
+
+
+    <div class="section-title">
+
+
+        <div>
+
+            <div class="eyebrow">
+                STEP 03 • SMART RECOMMENDATION
+            </div>
+
+            <h2>
+
+                A place isn't just
+                <span>beautiful.</span>
+
+                It's a possibility.
+
+            </h2>
+
+        </div>
+
+
+        <p>
+
+            Hidden India evaluates destination
+            characteristics to demonstrate where
+            responsible tourism could be expanded.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="score-dashboard">
+
+
+        <div class="score-main">
+
+
+            <div class="score-number">
+                91
+            </div>
+
+
+            <div>
+
+                <strong>
+                    Hidden Gem Score
+                </strong>
+
+                <p>
+                    Prototype recommendation
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="score-factors">
+
+
+            <div>
+
+                <span>
+                    Cultural significance
+                </span>
+
+                <div class="progress">
+                    <i style="width:92%"></i>
+                </div>
+
+                <b>92%</b>
+
+            </div>
+
+
+            <div>
+
+                <span>
+                    Uniqueness
+                </span>
+
+                <div class="progress">
+                    <i style="width:95%"></i>
+                </div>
+
+                <b>95%</b>
+
+            </div>
+
+
+            <div>
+
+                <span>
+                    Community potential
+                </span>
+
+                <div class="progress">
+                    <i style="width:87%"></i>
+                </div>
+
+                <b>87%</b>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="capacity">
+
+
+        <div>
+
+            <span>
+                TOURISM CAPACITY
+            </span>
+
+            <strong>
+                82 / 100
+            </strong>
+
+        </div>
+
+
+        <div class="capacity-bar">
+
+            <div></div>
+
+        </div>
+
+
+        <div class="capacity-labels">
+
+            <span>
+                Current pressure: LOW
+            </span>
+
+            <span>
+                Infrastructure: MODERATE
+            </span>
+
+            <span>
+                Community readiness: HIGH
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <p class="prototype-note">
+
+        * Prototype estimate. A production system would
+        use verified tourism footfall, infrastructure,
+        environmental and community data.
+
+    </p>
+
+</section>
+
+
+
+<!-- ================= PRESSURE DISTRIBUTION ================= -->
+
+<section class="distribution-section">
+
+
+    <div class="section-title">
+
+        <div>
+
+            <div class="eyebrow">
+                WHY THIS MATTERS
+            </div>
+
+            <h2>
+
+                A handful of places
+                <span>carry most of the load.</span>
+
+            </h2>
+
+        </div>
+
+
+        <p>
+
+            Illustrative distribution of tourist footfall,
+            based on commonly reported tourism concentration
+            patterns in India. A production system would use
+            verified state tourism board and footfall data.
+
+        </p>
+
+    </div>
+
+
+    <div class="distribution-bars">
+
+
+        <div class="dist-row">
+
+            <span class="dist-label">
+                Top 10 hotspots
+                <small>Taj Mahal, Goa, Jaipur, Manali...</small>
+            </span>
+
+            <div class="dist-bar">
+                <div class="dist-fill high" style="width:78%"></div>
+            </div>
+
+            <b class="dist-value">~78%</b>
+
+        </div>
+
+
+        <div class="dist-row">
+
+            <span class="dist-label">
+                Next 50 known destinations
+                <small>Popular but secondary circuits</small>
+            </span>
+
+            <div class="dist-bar">
+                <div class="dist-fill moderate" style="width:16%"></div>
+            </div>
+
+            <b class="dist-value">~16%</b>
+
+        </div>
+
+
+        <div class="dist-row">
+
+            <span class="dist-label">
+                1000+ hidden destinations
+                <small>Villages, heritage towns, nature sites</small>
+            </span>
+
+            <div class="dist-bar">
+                <div class="dist-fill low" style="width:6%"></div>
+            </div>
+
+            <b class="dist-value">~6%</b>
+
+        </div>
+
+
+    </div>
+
+
+    <p class="prototype-note">
+
+        * Illustrative figures for prototype purposes. Hidden India's
+        goal is to shift a meaningful share of that bottom bar upward —
+        moving demand toward places built to handle it.
+
+    </p>
+
+</section>
+
+
+
+<!-- ================= VIDEO / STORY ================= -->
+
+<section class="story">
+
+
+    <div class="story-image">
+
+
+        <img
+            src="https://images.unsplash.com/photo-1532664189809-02133fee698d?auto=format&fit=crop&w=1200&q=85"
+            alt="Indian village landscape">
+
+
+        <a
+            href="https://www.youtube.com/results?search_query=hidden+places+in+india"
+            target="_blank"
+            class="play-button">
+
+            ▶
+
+        </a>
+
+    </div>
+
+
+
+    <div class="story-content">
+
+
+        <div class="eyebrow">
+            SEE INDIA DIFFERENTLY
+        </div>
+
+
+        <h2>
+
+            Every destination
+            has a story.
+
+        </h2>
+
+
+        <p>
+
+            From traditional crafts and village
+            traditions to forgotten architecture
+            and natural landscapes — Hidden India
+            brings overlooked stories to travellers.
+
+        </p>
+
+
+        <a
+            href="https://www.youtube.com/results?search_query=lesser+known+places+in+India"
+            target="_blank"
+            class="watch-link">
+
+            Watch destination stories →
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= IMPACT ================= -->
+
+<section
+    class="impact"
+    id="impact">
+
+
+    <div class="eyebrow">
+        THE IMPACT
+    </div>
+
+
+    <h2>
+
+        Move tourism.
+
+        <span>
+            Move opportunity.
+        </span>
+
+    </h2>
+
+
+    <div class="impact-flow">
+
+
+        <div>
+
+            <span>01</span>
+
+            Hidden destination
+
+        </div>
+
+
+        <b>→</b>
+
+
+        <div>
+
+            <span>02</span>
+
+            Responsible tourists
+
+        </div>
+
+
+        <b>→</b>
+
+
+        <div>
+
+            <span>03</span>
+
+            Local businesses
+
+        </div>
+
+
+        <b>→</b>
+
+
+        <div>
+
+            <span>04</span>
+
+            Rural employment
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+
+    <div class="footer-logo">
+        ✦ HIDDEN INDIA
+    </div>
+
+
+    <p>
+        Discover places before they become hotspots.
+    </p>
+
+
+    <small>
+        AI • Responsible Tourism • Local Communities
+    </small>
+
+
+    <div class="team-credit">
+
+        <div class="team-credit-line"></div>
+
+        <div class="team-credit-label">
+            BUILT FOR SMART INDIA HACKATHON BY
+        </div>
+
+        <div class="team-credit-name">
+            Experiment X
+        </div>
+
+        <div class="team-credit-members">
+            <span>Anmol Pratap Singh</span>
+            <span>Anmol Gupta</span>
+            <span>Payal Makhani</span>
+            <span>Aniket Chaudhary</span>
+            <span>Abhishek Dhasmana</span>
+            <span>Prakhar Srivastava</span>
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script src="chat.js"></script>
+<script src="gem-finder-ui.js"></script>
+
+</body>
+
+</html>
+<!-- GitHub Pages deployment -->
